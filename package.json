@@ -1,0 +1,1 @@
+{"description":"Four quote posts boosting make.fun's newest X posts, summarised by main.ts.","engines":{"node":">=22.18"},"license":"MIT","name":"boost-x-daily-20261217-2000","private":true,"scripts":{"start":"node main.ts","test":"sh test_main.sh"},"type":"module","version":"1.0.0"}
